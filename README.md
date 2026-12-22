@@ -60,4 +60,3 @@ Für Entwickler und interessierte Anwender sind hier die wichtigsten Eckdaten de
 
 Kommunikations- & Digitaltechnik - PraM  
 HTBLuVA Salzburg / PBE
-```[cite: 2, 3]
